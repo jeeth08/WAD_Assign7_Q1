@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Times New Roman", Times, serif;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #7aa7e9;
+;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 460px;
+    background: linear-gradient(180deg, #f3f7fd, #e9eff8);
+    padding: 32px 36px;
+    border-radius: 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 26px;
+    color: #1f3c88;
+    font-size: 28px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 16px;
+    color: #1f3c88;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"] {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 9px;
+    border: 1px solid #c8d4ea;
+    background-color: #eef3fa;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #5b7bd5;
+    background-color: #ffffff;
+}
+
+.gender-group {
+    display: flex;
+    gap: 22px;
+    margin-top: 6px;
+    font-size: 15px;
+    color: #1f3c88;
+}
+
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 18px 0;
+    font-size: 15px;
+    color: #1f3c88;
+}
+
+.error {
+    color: #cc2b2b;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    background: #3e5bb8;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2b4699;
+}
+
+
+
+
+
+
+
+
+
+
+
